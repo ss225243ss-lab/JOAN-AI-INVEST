@@ -1,7 +1,7 @@
 {
   "source": "TAIFEX futContractsDate / TX foreign open interest",
   "source_url": "https://www.taifex.com.tw/cht/3/futContractsDate",
-  "generated_at": "2026-11-30T11:21:01.344471+00:00",
+  "generated_at": "2026-12-02T07:59:48.668975+00:00",
   "rows": [
     {
       "date": "2026-10-15",
@@ -188,6 +188,18 @@
       "net_open_interest": -109983,
       "long_open_interest": 8387,
       "short_open_interest": 118370
+    },
+    {
+      "date": "2026-12-01",
+      "net_open_interest": -110584,
+      "long_open_interest": 8143,
+      "short_open_interest": 118727
+    },
+    {
+      "date": "2026-12-02",
+      "net_open_interest": -108075,
+      "long_open_interest": 7260,
+      "short_open_interest": 115335
     }
   ]
 }
