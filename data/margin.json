@@ -1,7 +1,7 @@
 {
   "source": "TWSE MI_MARGN official credit trading statistics",
   "source_url": "https://www.twse.com.tw/zh/trading/margin/mi-margn.html",
-  "generated_at": "2026-12-03T15:54:20.465245+00:00",
+  "generated_at": "2026-12-04T21:30:05.866387+00:00",
   "note": "今日餘額可能修正；次交易日的前日餘額為官方建議優先參考欄位。融資金額單位為新臺幣仟元。",
   "rows": [
     {
@@ -482,6 +482,21 @@
       "margin_amount_thousand_twd": {
         "previous": 795065,
         "current": 434179578
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "margin_units": {
+        "previous": 6191,
+        "current": 8595096
+      },
+      "short_units": {
+        "previous": 1532,
+        "current": 206446
+      },
+      "margin_amount_thousand_twd": {
+        "previous": 391562,
+        "current": 437891989
       }
     }
   ]
