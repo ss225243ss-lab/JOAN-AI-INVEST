@@ -2,7 +2,7 @@
   "source": "TWSE BFI82U",
   "source_url": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html",
   "unit": "TWD",
-  "generated_at": "2026-12-08T21:54:49.660368+00:00",
+  "generated_at": "2026-12-10T00:49:11.493705+00:00",
   "rows": [
     {
       "date": "2026-10-20",
@@ -340,6 +340,16 @@
       "verified_html": true,
       "dealer": 1816047068,
       "total": -28213003921
+    },
+    {
+      "date": "2026-12-09",
+      "dealer_self": -901472137,
+      "dealer_hedge": -854079178,
+      "trust": 2149239554,
+      "foreign": -35730599876,
+      "verified_html": true,
+      "dealer": -1755551315,
+      "total": -35336911637
     }
   ]
 }
